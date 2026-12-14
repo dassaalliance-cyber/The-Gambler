@@ -1,0 +1,100 @@
+ @import url('https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Federo&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+  background-color: #29063e;
+  color: #c9d1d9;
+  font-family: Federo;
+  position: absolute;
+  top: 10%;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.arriere-plan {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.50)),
+    url(../../assets/img/formule_du_destin.png);
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+}
+
+.cache {
+  display: none;
+}
+.zone-secrete {
+  position: fixed;
+  top: 75vh;
+  left: 20vw;
+  width: 15vw;
+  height: 10vw;
+  cursor: pointer;
+}
+
+#objet-clique:checked ~ .terminal-cote{
+  display: block;
+}
+
+
+.terminal-cote {
+    display: none;
+  background-color: #9c76b8ea;
+  border: 5px solid #ffae0076;
+  border-radius: 8px;
+  padding: 15px 25px;
+  height: 100vh;
+  width: 50%;
+  box-shadow: 0 0 25px rgba(255, 219, 128, 0.863);
+  text-align: center;
+  position: relative;
+  top: -21vh;
+  right: 200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+p {
+  font-size: large;
+  color: #ffa600;
+  font-family: federo;
+  margin: 16px 0px;
+}
+
+blockquote {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #ff00f2;
+    background-color: #29063e;
+    padding: 15px;
+    border-radius: 5px;
+    margin: 5%;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #460865;
+    color: #ffa600;
+    border: 1px solid #ffa600;
+    padding: 12px 24px;
+    margin: 0px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+img{
+  position: relative;
+  width: 10%;
+  left: 90vw;
+  top: 75vh;
+  opacity: 0.4;
+  border-radius: 5px;
+}
